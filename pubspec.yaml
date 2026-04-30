@@ -1,0 +1,101 @@
+name: flowzone
+description: Application universelle de productivité et gestion financière gamifiée
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Backend & Auth ─────────────────────────────────────────────
+  supabase_flutter: ^2.5.0       # SDK Supabase officiel (Auth + DB + Realtime)
+
+  # ── State Management ───────────────────────────────────────────
+  flutter_riverpod: ^2.5.1       # State management moderne
+  riverpod_annotation: ^2.3.5
+
+  # ── Navigation ─────────────────────────────────────────────────
+  go_router: ^14.0.0             # Navigation déclarative
+
+  # ── Stockage local (cache offline) ─────────────────────────────
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.3
+
+  # ── UI & Animations ────────────────────────────────────────────
+  flutter_animate: ^4.5.0        # Animations déclaratives
+  lottie: ^3.1.0                 # Animations Lottie (JSON)
+  shimmer: ^3.0.0                # Skeleton loading
+
+  # ── Graphiques ─────────────────────────────────────────────────
+  fl_chart: ^0.68.0              # Charts modernes
+
+  # ── Formulaires & Validation ───────────────────────────────────
+  flutter_form_builder: ^9.3.0
+  form_builder_validators: ^10.0.1
+
+  # ── Utilitaires ────────────────────────────────────────────────
+  intl: ^0.19.0                  # Formatage dates / monnaies
+  uuid: ^4.4.0                   # Génération UUID
+  equatable: ^2.0.5              # Comparaison d'objets
+  freezed_annotation: ^2.4.1     # Modèles immutables
+  json_annotation: ^4.9.0
+  collection: ^1.18.0
+  logger: ^2.4.0                 # Logs structurés
+
+  # ── Image & Assets ─────────────────────────────────────────────
+  cached_network_image: ^3.3.1
+  image_picker: ^1.1.1
+  flutter_svg: ^2.0.10
+
+  # ── Notifications ──────────────────────────────────────────────
+  flutter_local_notifications: ^17.2.1
+  timezone: ^0.9.4
+
+  # ── Sécurité ───────────────────────────────────────────────────
+  flutter_secure_storage: ^9.2.2  # Stockage sécurisé tokens
+
+  # ── Feedback haptic ────────────────────────────────────────────
+  haptic_feedback: ^0.1.0+2
+
+  # ── Icons ──────────────────────────────────────────────────────
+  hugeicons: ^0.0.7              # Icon pack moderne
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+  # ── Code generation ────────────────────────────────────────────
+  build_runner: ^2.4.11
+  riverpod_generator: ^2.4.3
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/
+
+  fonts:
+    - family: Satoshi
+      fonts:
+        - asset: assets/fonts/Satoshi-Regular.ttf
+        - asset: assets/fonts/Satoshi-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Satoshi-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Satoshi-Black.ttf
+          weight: 900
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Regular.ttf
+        - asset: assets/fonts/JetBrainsMono-Bold.ttf
+          weight: 700
